@@ -29,7 +29,7 @@ jobs:
           npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
           mkdir -p www
           cp DR_KAM_ELEVAGE.html www/index.html
-          npx cap init "DR K.A.M ÉLEVAGE" "bf.drkam.elevage" --web-dir www
+          npx cap init "DR K.A.M ÉLEVAGE" "bf.drkam.elevage2026" --web-dir www
           npx cap add android
           npx cap sync android
 
